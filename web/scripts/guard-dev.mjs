@@ -9,6 +9,10 @@
  */
 import { execSync } from "node:child_process";
 
+// CI(Vercel 등)에는 개발 서버가 있을 수 없다. pgrep 이 없는 이미지에서
+// 빌드가 엉뚱하게 막히지 않도록 아예 건너뛴다.
+if (process.env.CI || process.env.VERCEL) process.exit(0);
+
 const running = (() => {
   try {
     return execSync("pgrep -f 'next dev' || true", { encoding: "utf8" }).trim();
