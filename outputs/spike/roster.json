@@ -1,0 +1,23 @@
+{
+  "역할 위치만 (시간 연속성 없음)": {
+    "tests": 2588,
+    "hit": 1011,
+    "frames": 2588,
+    "wrong": 1133,
+    "unassigned": 444
+  },
+  "시간 연속성만 (역할 위치 없음)": {
+    "tests": 2588,
+    "wrong": 1997,
+    "frames": 2588,
+    "hit": 413,
+    "unassigned": 178
+  },
+  "둘 다 (제안)": {
+    "tests": 2588,
+    "hit": 934,
+    "frames": 2588,
+    "wrong": 1123,
+    "unassigned": 531
+  }
+}

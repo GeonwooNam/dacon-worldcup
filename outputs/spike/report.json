@@ -1,0 +1,29 @@
+{
+  "match_id": 3869685,
+  "possession": 52,
+  "chain_seconds": 10.22,
+  "frames": 8,
+  "frame_gap_s": {
+    "min": 0.47,
+    "median": 1.43,
+    "max": 3.72
+  },
+  "detections": 109,
+  "detections_per_frame": 13.6,
+  "assigned_to_existing": 70,
+  "continuity_pct": 64.2,
+  "tracks_created": 39,
+  "tracks_covering_60pct": 3,
+  "tracks_covering_all": 0,
+  "tracks_named_by_anchor": 7,
+  "gated_out_pairs": 803,
+  "speed_mps": {
+    "median": 4.3,
+    "p95": 8.29,
+    "max": 11.02
+  },
+  "teleports_over_max_speed": 1,
+  "visible_ceiling": 13.6,
+  "confident_tracks": 25,
+  "confident_detection_pct": 82.6
+}

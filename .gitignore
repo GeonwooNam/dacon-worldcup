@@ -1,4 +1,18 @@
-data/
-.idea/
+# 원본 StatsBomb 데이터(631MB) — scripts/download_statsbomb_wc22.py 로 내려받는다
+/data/
+
+# v1 프로젝트
+/match_flow_ai/
+
+# 파이썬
 __pycache__/
+
+# 프런트엔드
+web/node_modules/
+web/.next/
+web/out/
+web/tsconfig.tsbuildinfo
+
+# OS / 에디터
 .DS_Store
+.idea/

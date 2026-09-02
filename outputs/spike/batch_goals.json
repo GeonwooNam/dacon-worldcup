@@ -1,0 +1,1216 @@
+{
+  "summary": {
+    "mode": "goals",
+    "chains": 149,
+    "frames": 2588,
+    "detections": 38065,
+    "detections_per_frame": 14.71,
+    "continuity_pct": 70.9,
+    "confident_detection_pct": 82.4,
+    "tracks_per_chain": 74.4,
+    "anchor_checks": 697,
+    "anchor_hits": 636,
+    "anchor_conflicts": 61,
+    "tracking_accuracy_pct": 91.2,
+    "speed_mps": {
+      "median": 3.54,
+      "p95": 8.59,
+      "max": 15.38
+    },
+    "skipped_short_chains": 23
+  },
+  "chains": [
+    {
+      "id": "3857255-69",
+      "frames": 9,
+      "det_per_frame": 15.8,
+      "conf_pct": 97.2,
+      "hits": 3,
+      "conflicts": 0
+    },
+    {
+      "id": "3857255-15",
+      "frames": 71,
+      "det_per_frame": 16.9,
+      "conf_pct": 91.0,
+      "hits": 20,
+      "conflicts": 1
+    },
+    {
+      "id": "3857255-66",
+      "frames": 5,
+      "det_per_frame": 13.8,
+      "conf_pct": 76.8,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857256-86",
+      "frames": 10,
+      "det_per_frame": 13.3,
+      "conf_pct": 65.4,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857256-69",
+      "frames": 7,
+      "det_per_frame": 12.9,
+      "conf_pct": 61.1,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857256-100",
+      "frames": 20,
+      "det_per_frame": 14.7,
+      "conf_pct": 91.5,
+      "hits": 5,
+      "conflicts": 1
+    },
+    {
+      "id": "3857256-39",
+      "frames": 9,
+      "det_per_frame": 14.6,
+      "conf_pct": 53.4,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3857256-55",
+      "frames": 5,
+      "det_per_frame": 12.2,
+      "conf_pct": 50.8,
+      "hits": 0,
+      "conflicts": 1
+    },
+    {
+      "id": "3857257-123",
+      "frames": 9,
+      "det_per_frame": 16.7,
+      "conf_pct": 92.7,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857258-115",
+      "frames": 35,
+      "det_per_frame": 18.7,
+      "conf_pct": 84.8,
+      "hits": 10,
+      "conflicts": 0
+    },
+    {
+      "id": "3857258-133",
+      "frames": 13,
+      "det_per_frame": 15.5,
+      "conf_pct": 70.6,
+      "hits": 3,
+      "conflicts": 0
+    },
+    {
+      "id": "3857259-105",
+      "frames": 9,
+      "det_per_frame": 11.1,
+      "conf_pct": 89.0,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3857259-52",
+      "frames": 5,
+      "det_per_frame": 17.0,
+      "conf_pct": 95.3,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857259-124",
+      "frames": 5,
+      "det_per_frame": 9.6,
+      "conf_pct": 12.5,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857259-122",
+      "frames": 9,
+      "det_per_frame": 10.7,
+      "conf_pct": 40.6,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857259-83",
+      "frames": 12,
+      "det_per_frame": 13.1,
+      "conf_pct": 77.7,
+      "hits": 5,
+      "conflicts": 0
+    },
+    {
+      "id": "3857260-192",
+      "frames": 15,
+      "det_per_frame": 11.7,
+      "conf_pct": 72.6,
+      "hits": 6,
+      "conflicts": 0
+    },
+    {
+      "id": "3857260-106",
+      "frames": 4,
+      "det_per_frame": 19.5,
+      "conf_pct": 92.3,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857261-95",
+      "frames": 5,
+      "det_per_frame": 12.6,
+      "conf_pct": 58.7,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857261-119",
+      "frames": 29,
+      "det_per_frame": 14.1,
+      "conf_pct": 71.2,
+      "hits": 9,
+      "conflicts": 0
+    },
+    {
+      "id": "3857262-148",
+      "frames": 5,
+      "det_per_frame": 10.6,
+      "conf_pct": 64.2,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857262-7",
+      "frames": 15,
+      "det_per_frame": 13.3,
+      "conf_pct": 73.9,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857262-36",
+      "frames": 4,
+      "det_per_frame": 17.5,
+      "conf_pct": 98.6,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857263-125",
+      "frames": 34,
+      "det_per_frame": 14.7,
+      "conf_pct": 88.8,
+      "hits": 14,
+      "conflicts": 0
+    },
+    {
+      "id": "3857263-163",
+      "frames": 10,
+      "det_per_frame": 15.7,
+      "conf_pct": 78.3,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3857264-81",
+      "frames": 31,
+      "det_per_frame": 16.9,
+      "conf_pct": 90.1,
+      "hits": 11,
+      "conflicts": 0
+    },
+    {
+      "id": "3857264-107",
+      "frames": 55,
+      "det_per_frame": 18.1,
+      "conf_pct": 98.4,
+      "hits": 26,
+      "conflicts": 3
+    },
+    {
+      "id": "3857266-144",
+      "frames": 18,
+      "det_per_frame": 15.6,
+      "conf_pct": 79.6,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857266-106",
+      "frames": 13,
+      "det_per_frame": 12.6,
+      "conf_pct": 78.0,
+      "hits": 3,
+      "conflicts": 0
+    },
+    {
+      "id": "3857266-119",
+      "frames": 3,
+      "det_per_frame": 17.0,
+      "conf_pct": 100.0,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857267-126",
+      "frames": 4,
+      "det_per_frame": 17.2,
+      "conf_pct": 100.0,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857267-128",
+      "frames": 5,
+      "det_per_frame": 16.4,
+      "conf_pct": 91.5,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857268-73",
+      "frames": 44,
+      "det_per_frame": 17.8,
+      "conf_pct": 87.2,
+      "hits": 14,
+      "conflicts": 0
+    },
+    {
+      "id": "3857269-144",
+      "frames": 16,
+      "det_per_frame": 17.3,
+      "conf_pct": 76.9,
+      "hits": 2,
+      "conflicts": 1
+    },
+    {
+      "id": "3857270-94",
+      "frames": 24,
+      "det_per_frame": 16.0,
+      "conf_pct": 77.1,
+      "hits": 4,
+      "conflicts": 1
+    },
+    {
+      "id": "3857271-130",
+      "frames": 60,
+      "det_per_frame": 12.7,
+      "conf_pct": 94.8,
+      "hits": 28,
+      "conflicts": 1
+    },
+    {
+      "id": "3857271-109",
+      "frames": 12,
+      "det_per_frame": 9.6,
+      "conf_pct": 42.6,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857271-52",
+      "frames": 19,
+      "det_per_frame": 11.1,
+      "conf_pct": 72.9,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857271-38",
+      "frames": 35,
+      "det_per_frame": 14.9,
+      "conf_pct": 75.8,
+      "hits": 6,
+      "conflicts": 0
+    },
+    {
+      "id": "3857271-106",
+      "frames": 13,
+      "det_per_frame": 15.8,
+      "conf_pct": 86.8,
+      "hits": 2,
+      "conflicts": 4
+    },
+    {
+      "id": "3857271-101",
+      "frames": 7,
+      "det_per_frame": 14.0,
+      "conf_pct": 39.8,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857273-170",
+      "frames": 26,
+      "det_per_frame": 12.8,
+      "conf_pct": 81.4,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857273-173",
+      "frames": 5,
+      "det_per_frame": 7.4,
+      "conf_pct": 78.4,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857274-95",
+      "frames": 8,
+      "det_per_frame": 14.0,
+      "conf_pct": 89.3,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857274-11",
+      "frames": 13,
+      "det_per_frame": 12.0,
+      "conf_pct": 71.8,
+      "hits": 2,
+      "conflicts": 1
+    },
+    {
+      "id": "3857275-117",
+      "frames": 8,
+      "det_per_frame": 11.1,
+      "conf_pct": 79.8,
+      "hits": 0,
+      "conflicts": 1
+    },
+    {
+      "id": "3857276-40",
+      "frames": 15,
+      "det_per_frame": 8.2,
+      "conf_pct": 78.9,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857276-67",
+      "frames": 7,
+      "det_per_frame": 13.1,
+      "conf_pct": 52.2,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857276-8",
+      "frames": 30,
+      "det_per_frame": 11.9,
+      "conf_pct": 86.6,
+      "hits": 12,
+      "conflicts": 2
+    },
+    {
+      "id": "3857278-62",
+      "frames": 19,
+      "det_per_frame": 13.7,
+      "conf_pct": 73.9,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857279-101",
+      "frames": 64,
+      "det_per_frame": 17.0,
+      "conf_pct": 94.5,
+      "hits": 30,
+      "conflicts": 0
+    },
+    {
+      "id": "3857279-48",
+      "frames": 6,
+      "det_per_frame": 9.8,
+      "conf_pct": 91.5,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857279-106",
+      "frames": 11,
+      "det_per_frame": 17.5,
+      "conf_pct": 85.4,
+      "hits": 3,
+      "conflicts": 0
+    },
+    {
+      "id": "3857279-40",
+      "frames": 6,
+      "det_per_frame": 17.7,
+      "conf_pct": 76.4,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857279-15",
+      "frames": 11,
+      "det_per_frame": 13.0,
+      "conf_pct": 74.1,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857280-152",
+      "frames": 10,
+      "det_per_frame": 16.6,
+      "conf_pct": 77.7,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857281-181",
+      "frames": 9,
+      "det_per_frame": 9.3,
+      "conf_pct": 75.0,
+      "hits": 1,
+      "conflicts": 1
+    },
+    {
+      "id": "3857281-3",
+      "frames": 24,
+      "det_per_frame": 11.0,
+      "conf_pct": 79.6,
+      "hits": 7,
+      "conflicts": 0
+    },
+    {
+      "id": "3857281-73",
+      "frames": 25,
+      "det_per_frame": 14.7,
+      "conf_pct": 85.0,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857281-141",
+      "frames": 16,
+      "det_per_frame": 13.9,
+      "conf_pct": 91.9,
+      "hits": 4,
+      "conflicts": 2
+    },
+    {
+      "id": "3857281-63",
+      "frames": 19,
+      "det_per_frame": 16.9,
+      "conf_pct": 88.5,
+      "hits": 5,
+      "conflicts": 0
+    },
+    {
+      "id": "3857282-60",
+      "frames": 15,
+      "det_per_frame": 12.8,
+      "conf_pct": 96.4,
+      "hits": 2,
+      "conflicts": 1
+    },
+    {
+      "id": "3857283-123",
+      "frames": 3,
+      "det_per_frame": 19.7,
+      "conf_pct": 91.5,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857283-151",
+      "frames": 6,
+      "det_per_frame": 11.8,
+      "conf_pct": 62.0,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857284-137",
+      "frames": 29,
+      "det_per_frame": 15.1,
+      "conf_pct": 86.1,
+      "hits": 7,
+      "conflicts": 0
+    },
+    {
+      "id": "3857284-147",
+      "frames": 5,
+      "det_per_frame": 9.4,
+      "conf_pct": 38.3,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857285-144",
+      "frames": 16,
+      "det_per_frame": 16.4,
+      "conf_pct": 95.1,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857285-171",
+      "frames": 16,
+      "det_per_frame": 12.9,
+      "conf_pct": 86.5,
+      "hits": 3,
+      "conflicts": 0
+    },
+    {
+      "id": "3857286-49",
+      "frames": 8,
+      "det_per_frame": 13.9,
+      "conf_pct": 47.7,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857288-47",
+      "frames": 14,
+      "det_per_frame": 11.4,
+      "conf_pct": 71.7,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857289-105",
+      "frames": 10,
+      "det_per_frame": 16.6,
+      "conf_pct": 75.3,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3857289-144",
+      "frames": 6,
+      "det_per_frame": 17.7,
+      "conf_pct": 82.1,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3857290-83",
+      "frames": 20,
+      "det_per_frame": 14.7,
+      "conf_pct": 85.4,
+      "hits": 6,
+      "conflicts": 0
+    },
+    {
+      "id": "3857291-19",
+      "frames": 60,
+      "det_per_frame": 16.9,
+      "conf_pct": 92.6,
+      "hits": 25,
+      "conflicts": 4
+    },
+    {
+      "id": "3857291-135",
+      "frames": 44,
+      "det_per_frame": 15.1,
+      "conf_pct": 88.1,
+      "hits": 15,
+      "conflicts": 1
+    },
+    {
+      "id": "3857291-112",
+      "frames": 17,
+      "det_per_frame": 11.9,
+      "conf_pct": 46.5,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857291-132",
+      "frames": 18,
+      "det_per_frame": 15.5,
+      "conf_pct": 92.5,
+      "hits": 5,
+      "conflicts": 1
+    },
+    {
+      "id": "3857291-80",
+      "frames": 71,
+      "det_per_frame": 15.8,
+      "conf_pct": 88.3,
+      "hits": 27,
+      "conflicts": 0
+    },
+    {
+      "id": "3857291-35",
+      "frames": 48,
+      "det_per_frame": 17.0,
+      "conf_pct": 79.6,
+      "hits": 11,
+      "conflicts": 0
+    },
+    {
+      "id": "3857292-161",
+      "frames": 45,
+      "det_per_frame": 14.7,
+      "conf_pct": 77.0,
+      "hits": 8,
+      "conflicts": 1
+    },
+    {
+      "id": "3857292-112",
+      "frames": 9,
+      "det_per_frame": 11.9,
+      "conf_pct": 88.8,
+      "hits": 3,
+      "conflicts": 0
+    },
+    {
+      "id": "3857292-133",
+      "frames": 37,
+      "det_per_frame": 14.1,
+      "conf_pct": 84.9,
+      "hits": 9,
+      "conflicts": 3
+    },
+    {
+      "id": "3857292-155",
+      "frames": 14,
+      "det_per_frame": 11.5,
+      "conf_pct": 69.6,
+      "hits": 3,
+      "conflicts": 0
+    },
+    {
+      "id": "3857292-17",
+      "frames": 8,
+      "det_per_frame": 15.9,
+      "conf_pct": 89.8,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857292-132",
+      "frames": 6,
+      "det_per_frame": 14.2,
+      "conf_pct": 63.5,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857293-48",
+      "frames": 10,
+      "det_per_frame": 11.9,
+      "conf_pct": 53.8,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3857293-57",
+      "frames": 17,
+      "det_per_frame": 15.0,
+      "conf_pct": 96.1,
+      "hits": 5,
+      "conflicts": 1
+    },
+    {
+      "id": "3857294-91",
+      "frames": 33,
+      "det_per_frame": 13.8,
+      "conf_pct": 79.1,
+      "hits": 7,
+      "conflicts": 0
+    },
+    {
+      "id": "3857294-58",
+      "frames": 13,
+      "det_per_frame": 14.8,
+      "conf_pct": 100.0,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3857295-141",
+      "frames": 4,
+      "det_per_frame": 14.5,
+      "conf_pct": 67.2,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857297-68",
+      "frames": 11,
+      "det_per_frame": 12.5,
+      "conf_pct": 67.2,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3857297-157",
+      "frames": 21,
+      "det_per_frame": 8.9,
+      "conf_pct": 79.0,
+      "hits": 4,
+      "conflicts": 3
+    },
+    {
+      "id": "3857298-133",
+      "frames": 14,
+      "det_per_frame": 12.8,
+      "conf_pct": 79.3,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857298-142",
+      "frames": 10,
+      "det_per_frame": 14.4,
+      "conf_pct": 99.3,
+      "hits": 3,
+      "conflicts": 0
+    },
+    {
+      "id": "3857298-146",
+      "frames": 6,
+      "det_per_frame": 14.3,
+      "conf_pct": 97.7,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857298-162",
+      "frames": 7,
+      "det_per_frame": 12.0,
+      "conf_pct": 90.5,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3857299-95",
+      "frames": 18,
+      "det_per_frame": 12.2,
+      "conf_pct": 64.4,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3857299-51",
+      "frames": 53,
+      "det_per_frame": 12.2,
+      "conf_pct": 74.3,
+      "hits": 9,
+      "conflicts": 2
+    },
+    {
+      "id": "3857299-113",
+      "frames": 16,
+      "det_per_frame": 12.2,
+      "conf_pct": 88.7,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857299-38",
+      "frames": 5,
+      "det_per_frame": 17.8,
+      "conf_pct": 74.2,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3857299-99",
+      "frames": 18,
+      "det_per_frame": 10.6,
+      "conf_pct": 80.1,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3857300-88",
+      "frames": 20,
+      "det_per_frame": 13.2,
+      "conf_pct": 79.5,
+      "hits": 4,
+      "conflicts": 2
+    },
+    {
+      "id": "3857300-78",
+      "frames": 27,
+      "det_per_frame": 13.6,
+      "conf_pct": 83.1,
+      "hits": 5,
+      "conflicts": 0
+    },
+    {
+      "id": "3857301-155",
+      "frames": 15,
+      "det_per_frame": 14.9,
+      "conf_pct": 74.0,
+      "hits": 1,
+      "conflicts": 1
+    },
+    {
+      "id": "3857301-70",
+      "frames": 23,
+      "det_per_frame": 16.3,
+      "conf_pct": 88.3,
+      "hits": 5,
+      "conflicts": 1
+    },
+    {
+      "id": "3857301-147",
+      "frames": 15,
+      "det_per_frame": 12.4,
+      "conf_pct": 57.5,
+      "hits": 3,
+      "conflicts": 0
+    },
+    {
+      "id": "3857301-96",
+      "frames": 3,
+      "det_per_frame": 19.3,
+      "conf_pct": 98.3,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3869117-137",
+      "frames": 20,
+      "det_per_frame": 12.9,
+      "conf_pct": 81.1,
+      "hits": 6,
+      "conflicts": 0
+    },
+    {
+      "id": "3869117-125",
+      "frames": 11,
+      "det_per_frame": 17.1,
+      "conf_pct": 89.4,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3869117-20",
+      "frames": 38,
+      "det_per_frame": 11.3,
+      "conf_pct": 78.5,
+      "hits": 10,
+      "conflicts": 0
+    },
+    {
+      "id": "3869117-72",
+      "frames": 5,
+      "det_per_frame": 16.6,
+      "conf_pct": 100.0,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3869118-73",
+      "frames": 8,
+      "det_per_frame": 13.1,
+      "conf_pct": 34.3,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3869118-60",
+      "frames": 13,
+      "det_per_frame": 12.7,
+      "conf_pct": 89.1,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3869118-96",
+      "frames": 15,
+      "det_per_frame": 15.1,
+      "conf_pct": 74.9,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3869151-120",
+      "frames": 15,
+      "det_per_frame": 14.0,
+      "conf_pct": 37.1,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3869151-52",
+      "frames": 11,
+      "det_per_frame": 18.3,
+      "conf_pct": 92.5,
+      "hits": 3,
+      "conflicts": 1
+    },
+    {
+      "id": "3869151-89",
+      "frames": 12,
+      "det_per_frame": 10.6,
+      "conf_pct": 62.2,
+      "hits": 2,
+      "conflicts": 1
+    },
+    {
+      "id": "3869152-121",
+      "frames": 9,
+      "det_per_frame": 10.1,
+      "conf_pct": 53.8,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3869152-73",
+      "frames": 17,
+      "det_per_frame": 17.8,
+      "conf_pct": 85.1,
+      "hits": 7,
+      "conflicts": 1
+    },
+    {
+      "id": "3869152-143",
+      "frames": 14,
+      "det_per_frame": 14.6,
+      "conf_pct": 96.1,
+      "hits": 3,
+      "conflicts": 4
+    },
+    {
+      "id": "3869219-60",
+      "frames": 7,
+      "det_per_frame": 17.3,
+      "conf_pct": 97.5,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3869219-87",
+      "frames": 38,
+      "det_per_frame": 15.4,
+      "conf_pct": 86.5,
+      "hits": 9,
+      "conflicts": 1
+    },
+    {
+      "id": "3869253-46",
+      "frames": 23,
+      "det_per_frame": 17.9,
+      "conf_pct": 64.8,
+      "hits": 6,
+      "conflicts": 0
+    },
+    {
+      "id": "3869253-13",
+      "frames": 34,
+      "det_per_frame": 17.1,
+      "conf_pct": 83.1,
+      "hits": 8,
+      "conflicts": 1
+    },
+    {
+      "id": "3869253-55",
+      "frames": 11,
+      "det_per_frame": 12.2,
+      "conf_pct": 80.6,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3869253-136",
+      "frames": 5,
+      "det_per_frame": 19.0,
+      "conf_pct": 94.7,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3869254-91",
+      "frames": 13,
+      "det_per_frame": 15.2,
+      "conf_pct": 65.5,
+      "hits": 1,
+      "conflicts": 1
+    },
+    {
+      "id": "3869254-115",
+      "frames": 11,
+      "det_per_frame": 14.1,
+      "conf_pct": 85.2,
+      "hits": 4,
+      "conflicts": 0
+    },
+    {
+      "id": "3869254-96",
+      "frames": 14,
+      "det_per_frame": 15.3,
+      "conf_pct": 86.0,
+      "hits": 2,
+      "conflicts": 1
+    },
+    {
+      "id": "3869254-98",
+      "frames": 4,
+      "det_per_frame": 19.8,
+      "conf_pct": 60.8,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3869254-157",
+      "frames": 34,
+      "det_per_frame": 17.1,
+      "conf_pct": 95.9,
+      "hits": 14,
+      "conflicts": 0
+    },
+    {
+      "id": "3869254-33",
+      "frames": 5,
+      "det_per_frame": 18.4,
+      "conf_pct": 97.8,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3869321-133",
+      "frames": 20,
+      "det_per_frame": 19.0,
+      "conf_pct": 81.1,
+      "hits": 5,
+      "conflicts": 0
+    },
+    {
+      "id": "3869321-54",
+      "frames": 32,
+      "det_per_frame": 17.2,
+      "conf_pct": 80.0,
+      "hits": 6,
+      "conflicts": 0
+    },
+    {
+      "id": "3869321-162",
+      "frames": 4,
+      "det_per_frame": 19.0,
+      "conf_pct": 93.4,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3869354-44",
+      "frames": 14,
+      "det_per_frame": 14.1,
+      "conf_pct": 78.7,
+      "hits": 2,
+      "conflicts": 1
+    },
+    {
+      "id": "3869354-151",
+      "frames": 7,
+      "det_per_frame": 13.7,
+      "conf_pct": 43.8,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3869420-229",
+      "frames": 13,
+      "det_per_frame": 14.1,
+      "conf_pct": 80.3,
+      "hits": 5,
+      "conflicts": 1
+    },
+    {
+      "id": "3869420-246",
+      "frames": 18,
+      "det_per_frame": 12.7,
+      "conf_pct": 59.2,
+      "hits": 2,
+      "conflicts": 0
+    },
+    {
+      "id": "3869486-76",
+      "frames": 24,
+      "det_per_frame": 16.0,
+      "conf_pct": 81.0,
+      "hits": 7,
+      "conflicts": 2
+    },
+    {
+      "id": "3869519-61",
+      "frames": 5,
+      "det_per_frame": 13.8,
+      "conf_pct": 14.5,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3869552-126",
+      "frames": 20,
+      "det_per_frame": 15.2,
+      "conf_pct": 86.5,
+      "hits": 1,
+      "conflicts": 2
+    },
+    {
+      "id": "3869552-6",
+      "frames": 35,
+      "det_per_frame": 15.8,
+      "conf_pct": 85.0,
+      "hits": 11,
+      "conflicts": 0
+    },
+    {
+      "id": "3869684-71",
+      "frames": 32,
+      "det_per_frame": 14.9,
+      "conf_pct": 95.2,
+      "hits": 10,
+      "conflicts": 1
+    },
+    {
+      "id": "3869684-13",
+      "frames": 5,
+      "det_per_frame": 18.2,
+      "conf_pct": 80.2,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3869684-11",
+      "frames": 5,
+      "det_per_frame": 19.4,
+      "conf_pct": 100.0,
+      "hits": 0,
+      "conflicts": 0
+    },
+    {
+      "id": "3869685-228",
+      "frames": 11,
+      "det_per_frame": 12.4,
+      "conf_pct": 70.6,
+      "hits": 4,
+      "conflicts": 2
+    },
+    {
+      "id": "3869685-52",
+      "frames": 8,
+      "det_per_frame": 13.6,
+      "conf_pct": 82.6,
+      "hits": 1,
+      "conflicts": 0
+    },
+    {
+      "id": "3869685-165",
+      "frames": 19,
+      "det_per_frame": 16.0,
+      "conf_pct": 76.3,
+      "hits": 6,
+      "conflicts": 0
+    }
+  ]
+}
