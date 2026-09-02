@@ -1,0 +1,214 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────────────────────────────────
+   토큰 — 다크가 기본이다. 피치 시각화는 어두운 지면 위에서 밀도가 읽히고,
+   이 제품은 '경기를 다시 보는 화면'이지 문서가 아니기 때문. 라이트는 대체 모드로 완비.
+   시리즈 색 2종은 dataviz 검증기(validate_palette.js)를 통과한 값이다.
+     light  #AE6B1E / #0079A8  on #F4F6F5   — 5개 검사 전부 PASS
+     dark   #C87F26 / #2E9EC4  on #0D1512   — 5개 검사 전부 PASS
+   범주형 쌍이 곧 발산 쌍이다: 홈 ↔ 중립 ↔ 원정 (모멘텀, 피치 컨트롤).
+   순차 램프는 별도 색상을 도입하지 않고 '그 팀의 색'을 쓴다 (히트맵은 한 팀씩).
+   ───────────────────────────────────────────────────────────────────────── */
+:root {
+  color-scheme: dark;
+  --surface-0: #080d0b;
+  --surface-1: #0d1512;
+  --surface-2: #151f1b;
+  --line: #22302b;
+  --line-strong: #35463f;
+
+  --ink-1: #eef2f0;
+  --ink-2: #9aa8a2;
+  --ink-3: #6a7a73;
+
+  --home: #c87f26;
+  --away: #2e9ec4;
+  --neutral: #6a7a73;
+
+  --pitch-bg: #101a16;
+  --pitch-line: #263630;
+
+  --card-yellow: #d8b12a;
+  --card-red: #d95546;
+
+  --grid: color-mix(in oklab, var(--ink-3) 26%, transparent);
+  --focus: #2e9ec4;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+  --surface-0: #eceeec;
+  --surface-1: #f4f6f5;
+  --surface-2: #ffffff;
+  --line: #d5dad7;
+  --line-strong: #b9c0bc;
+
+  --ink-1: #0d1512;
+  --ink-2: #45524d;
+  --ink-3: #6d7a75;
+
+  --home: #ae6b1e;
+  --away: #0079a8;
+  --neutral: #8d9793;
+
+  --pitch-bg: #e8ebe9;
+  --pitch-line: #c3ccc7;
+
+  --card-yellow: #b8860b;
+  --card-red: #b02a1e;
+
+  --grid: color-mix(in oklab, var(--ink-3) 18%, transparent);
+  --focus: #0079a8;
+  }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --surface-0: #eceeec;
+  --surface-1: #f4f6f5;
+  --surface-2: #ffffff;
+  --line: #d5dad7;
+  --line-strong: #b9c0bc;
+
+  --ink-1: #0d1512;
+  --ink-2: #45524d;
+  --ink-3: #6d7a75;
+
+  --home: #ae6b1e;
+  --away: #0079a8;
+  --neutral: #8d9793;
+
+  --pitch-bg: #e8ebe9;
+  --pitch-line: #c3ccc7;
+
+  --card-yellow: #b8860b;
+  --card-red: #b02a1e;
+
+  --grid: color-mix(in oklab, var(--ink-3) 18%, transparent);
+  --focus: #0079a8;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-0: #080d0b;
+  --surface-1: #0d1512;
+  --surface-2: #151f1b;
+  --line: #22302b;
+  --line-strong: #35463f;
+
+  --ink-1: #eef2f0;
+  --ink-2: #9aa8a2;
+  --ink-3: #6a7a73;
+
+  --home: #c87f26;
+  --away: #2e9ec4;
+  --neutral: #6a7a73;
+
+  --pitch-bg: #101a16;
+  --pitch-line: #263630;
+
+  --card-yellow: #d8b12a;
+  --card-red: #d95546;
+
+  --grid: color-mix(in oklab, var(--ink-3) 26%, transparent);
+  --focus: #2e9ec4;
+}
+
+@theme inline {
+  --color-surface-0: var(--surface-0);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink-1: var(--ink-1);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-home: var(--home);
+  --color-away: var(--away);
+  --font-display: var(--font-archivo);
+  --font-sans: var(--font-instrument);
+  --font-mono: var(--font-plex-mono);
+}
+
+html {
+  background: var(--surface-0);
+}
+
+body {
+  background: var(--surface-0);
+  color: var(--ink-1);
+  font-size: 15px;
+  line-height: 1.55;
+  font-family: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "cv05" 1;
+}
+
+/* 디스플레이 — 중계 자막의 확장 그로테스크 어휘 */
+.display {
+  font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  font-variation-settings: "wdth" 112;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.display-wide {
+  font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  font-variation-settings: "wdth" 125;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* 수치·타임코드 — 계기판 어휘. 항상 tabular */
+.num {
+  font-family: var(--font-plex-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "zero" 1;
+}
+
+.eyebrow {
+  font-family: var(--font-plex-mono), ui-monospace, monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--away) 30%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 두 팀 밀도를 겹칠 때의 블렌드.
+   어두운 지면에서는 겹친 곳이 밝아져야(screen) 경합 지역으로 읽히고,
+   밝은 지면에서는 반대로 어두워져야(multiply) 한다. 한쪽만 쓰면 다른 테마에서 사라진다. */
+.blend-stack { isolation: isolate; }
+.blend-layer { mix-blend-mode: screen; }
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .blend-layer { mix-blend-mode: multiply; }
+}
+:root[data-theme="light"] .blend-layer { mix-blend-mode: multiply; }
+
+/* 가로 스크롤이 필요한 컨테이너 */
+.scroll-x {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.scroll-x::-webkit-scrollbar { height: 6px; }
+.scroll-x::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 3px;
+}
