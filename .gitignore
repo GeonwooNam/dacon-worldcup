@@ -16,3 +16,6 @@ web/tsconfig.tsbuildinfo
 # OS / 에디터
 .DS_Store
 .idea/
+
+# 개인 메모·회의록 (로컬 보관용)
+/_private/
